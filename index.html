@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Cinzel:wght@400;500;600;700;800;900&family=Great+Vibes&family=Noto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Galindo&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+ID:wght@100..400&family=Yuyu&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <title>Certificate Of Internship</title>
+   
+</head>
+
+<body>
+
+<div class="certificate">
+    <div class="overlay">
+
+        <!-- Header -->
+
+        <div class="header">
+            <div class="company">
+                <img src="./assets/logo.png" alt="Logo">
+                <h1>Vaastman Solutions</h1>
+            </div>
+
+            <div class="certificate-info">
+                <p>
+                    Issue Date :
+                    <span>{{issueDate}}</span>
+                </p>
+
+                <p>
+                    Registration No. :
+                    <span>{{registrationNo}}</span>
+                </p>
+            </div>
+        </div>
+
+        <!-- Certificate Heading -->
+
+        <div class="title">
+            <h2>CERTIFICATE OF INTERNSHIP</h2>
+        </div>
+
+        <!-- Content Start -->
+
+        <div class="content">
+            <p>
+                This is to certify that
+                <strong>{{studentName}}</strong>
+                S/O/D/O
+                <strong>{{guardianName}}</strong>
+                is a regular student of
+                <strong>{{course}}</strong>
+                (MJC Subject -
+                <strong>{{subject}}</strong>)
+                four-year degree course of
+                <strong>V<sub>th</sub> Semester</strong>
+                having University Reg. No.
+                <strong>{{universityRegNo}}</strong>
+                of
+                <strong>{{collegeName}}</strong>.
+                He/She has successfully completed his/her
+                <strong>120 hours</strong>
+                internship program on topic of
+                <strong>{{topic}}</strong>
+                &amp; obtained grade
+                <strong>{{grade}}</strong>.
+            </p>
+
+            <div class="message">
+                <p>
+                    We wish all success in his/her future endeavor.
+                </p>
+            </div>
+        </div>
+
+        <!-- ==========================
+                SIGNATURE SECTION
+        ========================== -->
+
+        <div class="signature-wrapper">
+            <div class="sign1-box">
+                <img
+                    src="./assets/trainer4.png"
+                    alt="Sign"
+                    class="trainer-sign-image"
+                >
+            </div>
+
+            <div class="sign2-box">
+                <img
+                    src="./assets/director.png"
+                    alt="Sign"
+                    class="dir-sign-image"
+                >
+            </div>
+            
+
+            <div class="stamp-box">
+                <img
+                    src="./assets/stamp.png"
+                    alt="Stamp"
+                    class="stamp-image"
+                >
+            </div>
+
+        <!-- QR Code -->
+
+        <div class="qr-box">
+            <img
+                src="./assets/QR.png"
+                alt="QR Code"
+            >
+        </div>
+
+                <!-- ==========================
+                FOOTER DESIGN
+        ========================== -->
+
+        <div class="footer-design"></div>
+    </div>
+</div>
+</body>
+</html>
